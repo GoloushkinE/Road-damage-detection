@@ -1,0 +1,9 @@
+ultralytics>=8.4.0
+customtkinter>=6.0.0
+darkdetect>=0.8.0
+opencv-python
+matplotlib
+seaborn
+pandas
+numpy
+scikit-learn
